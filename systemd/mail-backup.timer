@@ -1,0 +1,11 @@
+[Unit]
+Description=Sauvegarde quotidienne du serveur de messagerie (02h00)
+
+[Timer]
+OnCalendar=*-*-* 02:00:00
+Persistent=true
+RandomizedDelaySec=120
+Unit=mail-backup.service
+
+[Install]
+WantedBy=timers.target
