@@ -1,0 +1,10 @@
+[Unit]
+Description=Sauvegarde du serveur de messagerie (Maildir + /etc)
+After=local-fs.target postfix.service dovecot.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/mail-backup.sh
+Nice=10
+IOSchedulingClass=idle
+
