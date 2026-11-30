@@ -17,10 +17,10 @@ mailbox_size_limit = 0
 recipient_delimiter = +
 
 # Uncomment during integration with Membre 2 (Dovecot):
-# smtpd_sasl_type = dovecot
-# smtpd_sasl_path = private/auth
-# smtpd_sasl_auth_enable = yes
-# smtpd_recipient_restrictions = permit_mynetworks, permit_sasl_authenticated, reject_unauth_destination
+smtpd_sasl_type = dovecot
+smtpd_sasl_path = private/auth
+smtpd_sasl_auth_enable = yes
+smtpd_recipient_restrictions = permit_mynetworks, permit_sasl_authenticated, reject_unauth_destination
 
 # Protection anti-relais obligatoire (Postfix >= 3.x)
 smtpd_relay_restrictions = permit_mynetworks, permit_sasl_authenticated, defer_unauth_destination
